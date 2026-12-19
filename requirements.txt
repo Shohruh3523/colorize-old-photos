@@ -1,0 +1,4 @@
+torch>=2.2
+timm>=0.9
+opencv-python>=4.8
+numpy>=1.24

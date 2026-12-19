@@ -1,0 +1,13 @@
+# model weights (~900 MB) — download separately
+*.pth
+# your photos stay local
+input/*
+output/*
+!input/.gitkeep
+!output/.gitkeep
+# python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
