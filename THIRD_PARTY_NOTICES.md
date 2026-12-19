@@ -13,3 +13,9 @@ https://github.com/HolyWu/vs-ddcolor/releases/download/model/ddcolor_modelscope.
 Paper: Kang et al., "DDColor: Towards Photo-Realistic Image Colorization via Dual Decoders", ICCV 2023.
 
 Only `colorize.py` and the documentation are original work under the MIT License.
+
+## Example images
+
+`docs/before.jpg` / `docs/after.jpg`: Dorothea Lange, "Destitute pea pickers in California. Mother of seven children" (*Migrant Mother*), 1936.
+Public domain (U.S. Farm Security Administration), Library of Congress, via
+https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg — `after.jpg` is the same photo colorized by this tool.

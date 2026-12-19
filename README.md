@@ -22,12 +22,11 @@ Based on **[DDColor](https://github.com/piddnad/DDColor)** (ICCV 2023), one of t
 
 ### Before / after
 
-| Before (B&W scan) | After |
+| Before | After — `python colorize.py` |
 |---|---|
-| *your scanned photo* | *the same photo in color, all details kept* |
+| ![before](docs/before.jpg) | ![after](docs/after.jpg) |
 
-> Add your own example: put a photo into `input/`, run the script, and compare with `output/`.
-> (The author's family photos are intentionally not published.)
+<sub>Example photo: Dorothea Lange, *Migrant Mother*, 1936 — public domain, Library of Congress (via Wikimedia Commons). Colorized with default settings, no retouching.</sub>
 
 ### Install
 
@@ -95,12 +94,11 @@ Model weights are downloaded from the authors' release and are not part of this 
 
 ### До / после
 
-| До (ч/б скан) | После |
+| До | После — `python colorize.py` |
 |---|---|
-| *ваш скан* | *то же фото в цвете, все детали на месте* |
+| ![до](docs/before.jpg) | ![после](docs/after.jpg) |
 
-> Пример легко сделать самому: положите фото в `input/`, запустите скрипт и сравните с `output/`.
-> (Семейные фото автора намеренно не публикуются.)
+<sub>Фото для примера: Доротея Ланг, «Мать-переселенка», 1936 — общественное достояние, Библиотека Конгресса США (Wikimedia Commons). Раскрашено с настройками по умолчанию, без ретуши.</sub>
 
 ### Установка
 
